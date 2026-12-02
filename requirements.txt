@@ -1,0 +1,16 @@
+# =============================================================================
+# Dependencias principales - Alerta IA / Seguridad SOS
+# Backend Flask + Visión por Computadora (OpenCV + MediaPipe) + PostgreSQL + Kivy
+# =============================================================================
+
+flask>=3.0.0
+opencv-python>=4.9.0
+mediapipe>=0.10.14
+numpy>=1.26.0
+psycopg2-binary>=2.9.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# App Móvil estrictamente en Kivy
+kivy>=2.3.0
+pillow>=10.0.0
